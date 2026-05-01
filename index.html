@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto HTML y CSS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR (Ejercicio 7) -->
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#listas">Listas</a>
+    <a href="#tabla">Tabla</a>
+    <a href="#formulario">Formulario</a>
+    <a href="#bio">Biografía</a>
+    <a href="#galeria">Galería</a>
+</nav>
+
+<!-- Ejercicio 1 -->
+<section id="inicio">
+    <h1>Hola, mundo!</h1>
+    <p>Mi nombre es Sebastián</p>
+</section>
+
+<!-- Ejercicio 2 -->
+<section id="listas">
+    <h2>Red social favorita</h2>
+    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+
+    <h3>Pasatiempos</h3>
+    <ul>
+        <li>Programar</li>
+        <li>Jugar videojuegos</li>
+        <li>Escuchar música</li>
+    </ul>
+</section>
+
+<!-- Ejercicio 3 -->
+<section id="tabla">
+    <h2>Tabla de países</h2>
+    <table>
+        <tr>
+            <th>País</th>
+            <th>Capital</th>
+            <th>Continente</th>
+        </tr>
+        <tr>
+            <td>Ecuador</td>
+            <td>Quito</td>
+            <td>América</td>
+        </tr>
+        <tr>
+            <td>España</td>
+            <td>Madrid</td>
+            <td>Europa</td>
+        </tr>
+    </table>
+</section>
+
+<!-- Ejercicio 4 -->
+<section id="formulario">
+    <h2>Formulario</h2>
+    <form>
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo" required>
+        <input type="number" placeholder="Edad" required>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<!-- Ejercicio 5 -->
+<section id="bio">
+    <h2>Mi Biografía</h2>
+    <p>HOLA! Soy Sebastian Lasso estudiante de 20 años actualmente cursando la carrera de Ingeniería en Sistemas insteligentes</p>
+</section>
+
+<!-- Ejercicio 6 -->
+<section>
+    <h2>Caja</h2>
+    <div class="caja">
+        Programacion Web Avanzada
+    </div>
+</section>
+
+<!-- Ejercicio 9 -->
+<section id="galeria">
+    <h2>Galería</h2>
+
+    <div class="galeria">
+        <a href="#img1">
+            <img src="img/img1.jpg">
+        </a>
+        <a href="#img2">
+            <img src="img/img2.jpg">
+        </a>
+        <a href="#img3">
+            <img src="img/img3.jpg">
+        </a>
+    </div>
+
+    <!-- POPUPS -->
+    <div id="img1" class="popup">
+        <a href="#" class="cerrar">X</a>
+        <img src="img/img1.jpg">
+    </div>
+
+    <div id="img2" class="popup">
+        <a href="#" class="cerrar">X</a>
+        <img src="img/img2.jpg">
+    </div>
+
+    <div id="img3" class="popup">
+        <a href="#" class="cerrar">X</a>
+        <img src="img/img3.jpg">
+    </div>
+
+</section>
+
+<!-- Ejercicio 10 -->
+<header class="header">Encabezado</header>
+
+<main class="layout">
+    <section class="contenido">Contenido principal</section>
+    <aside class="sidebar">Barra lateral</aside>
+</main>
+
+<footer class="footer">Pie de página</footer>
+
+</body>
+</html>
